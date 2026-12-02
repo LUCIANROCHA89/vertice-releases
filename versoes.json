@@ -1,16 +1,19 @@
 {
   "vertice_crm": {
-    "versionCode": 26,
-    "versionName": "1.0.25",
-    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.25",
-    "sha256": "78d5dd595711b1c24451c5dcf249aaa94ca54143d8b33d97a12da24fc805c74d",
+    "versionCode": 31,
+    "versionName": "1.0.30",
+    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.30",
+    "sha256": "4a589436eec662f6905c1b341dd107b35603c1ba7150e85d7d915c7e07494a66",
     "tamanhoMB": 0.2,
     "obrigatoria": false,
     "minVersionCodeSuportado": 15,
     "novidades": [
-      "Widget do FLUXO sem contagem de cartões: o compacto mostra cada coluna com os 2 primeiros clientes; o grande mostra a coluna e a posição (1 de 6), com mais espaço para os cartões."
+      "Orçamento: um arquiteto também pode ser o cliente (por exemplo, a arquiteta que compra para ela mesma).",
+      "Calendário legível no tema escuro e ambientes do orçamento em ordem.",
+      "Fluxo: gerar orçamento liga ao cartão do projeto certo do cliente.",
+      "Equipes: supervisor só altera os registros da própria equipe; aviso quando alguém altera um registro seu."
     ],
-    "data": "2026-11-17",
+    "data": "2026-12-01",
     "servidor": "supabase"
   }
 }
