@@ -1,17 +1,17 @@
 {
   "vertice_crm": {
-    "versionCode": 33,
-    "versionName": "1.0.32",
-    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.32",
-    "sha256": "4f71aacf4fa8bc00193bbbb9a0f0b2302d0da2ca61bc98d4f8c212bf78e14b20",
+    "versionCode": 34,
+    "versionName": "1.0.33",
+    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.33",
+    "sha256": "7158c7b46c365661e48101f4c28e9c4e5f1dac7ef74cc5d1850800bc7df14ec6",
     "tamanhoMB": 0.2,
     "obrigatoria": false,
     "minVersionCodeSuportado": 15,
     "novidades": [
-      "Retirado o botão de compartilhar orçamento e contrato.",
-      "Orçamento: um arquiteto também pode ser o cliente (por exemplo, a arquiteta que compra para ela mesma)."
+      "Cliente e arquiteto podem ter o mesmo nome (o arquiteto que compra na loja): são dois cadastros separados.",
+      "Orçamento: o cliente é escolhido só entre os clientes."
     ],
-    "data": "2026-12-01",
+    "data": "2026-12-02",
     "servidor": "supabase"
   }
 }
