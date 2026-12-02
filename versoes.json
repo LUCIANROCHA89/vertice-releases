@@ -1,14 +1,14 @@
 {
   "vertice_crm": {
-    "versionCode": 32,
-    "versionName": "1.0.31",
-    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.31",
-    "sha256": "48b3ed26fe8dfc0530f52ca92eb8c2702a450273f9ebf8ea4c39a4662d73e9bc",
+    "versionCode": 33,
+    "versionName": "1.0.32",
+    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.32",
+    "sha256": "4f71aacf4fa8bc00193bbbb9a0f0b2302d0da2ca61bc98d4f8c212bf78e14b20",
     "tamanhoMB": 0.2,
     "obrigatoria": false,
     "minVersionCodeSuportado": 15,
     "novidades": [
-      "Compartilhar orçamento e contrato: o PDF vai direto para o WhatsApp, e-mail ou outro aplicativo, com a mensagem pronta.",
+      "Retirado o botão de compartilhar orçamento e contrato.",
       "Orçamento: um arquiteto também pode ser o cliente (por exemplo, a arquiteta que compra para ela mesma)."
     ],
     "data": "2026-12-01",
