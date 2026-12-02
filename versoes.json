@@ -1,17 +1,15 @@
 {
   "vertice_crm": {
-    "versionCode": 31,
-    "versionName": "1.0.30",
-    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.30",
-    "sha256": "4a589436eec662f6905c1b341dd107b35603c1ba7150e85d7d915c7e07494a66",
+    "versionCode": 32,
+    "versionName": "1.0.31",
+    "url": "https://zrenoivcnlopzqgliopd.supabase.co/functions/v1/baixar-app?app=vertice_crm&v=1.0.31",
+    "sha256": "48b3ed26fe8dfc0530f52ca92eb8c2702a450273f9ebf8ea4c39a4662d73e9bc",
     "tamanhoMB": 0.2,
     "obrigatoria": false,
     "minVersionCodeSuportado": 15,
     "novidades": [
-      "Orçamento: um arquiteto também pode ser o cliente (por exemplo, a arquiteta que compra para ela mesma).",
-      "Calendário legível no tema escuro e ambientes do orçamento em ordem.",
-      "Fluxo: gerar orçamento liga ao cartão do projeto certo do cliente.",
-      "Equipes: supervisor só altera os registros da própria equipe; aviso quando alguém altera um registro seu."
+      "Compartilhar orçamento e contrato: o PDF vai direto para o WhatsApp, e-mail ou outro aplicativo, com a mensagem pronta.",
+      "Orçamento: um arquiteto também pode ser o cliente (por exemplo, a arquiteta que compra para ela mesma)."
     ],
     "data": "2026-12-01",
     "servidor": "supabase"
